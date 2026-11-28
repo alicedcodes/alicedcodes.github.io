@@ -1,5 +1,34 @@
+import { createMemo } from "solid-js";
 import "./App.css";
+import { createClock } from "./primitives/create-clock";
+
+const TIME_ZONE = "Australia/Brisbane";
+
+const timeFormat = new Intl.DateTimeFormat(navigator.language, {
+  timeZone: TIME_ZONE,
+  timeStyle: "short",
+});
+const dayFormat = new Intl.DateTimeFormat(navigator.language, {
+  timeZone: TIME_ZONE,
+  weekday: "long",
+});
 
 export default function App() {
-  return <>Hello, World!</>;
+  const now = createClock();
+
+  const timeAndDay = createMemo(() => {
+    const n = now();
+    return `${timeFormat.format(n)} on ${dayFormat.format(n)}`;
+  });
+
+  return (
+    <>
+      <h1>Hey, I'm Alice!</h1>
+
+      <p>
+        I'm an amateur programmer from <b>Brisbane, Australia</b>, where it is <b>{timeAndDay()}</b>
+        .
+      </p>
+    </>
+  );
 }
