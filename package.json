@@ -1,0 +1,25 @@
+{
+  "name": "alicedcodes.github.io",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vp build",
+    "dev": "vp dev",
+    "lint": "vp lint",
+    "prepare": "vp config",
+    "serve": "vp preview"
+  },
+  "dependencies": {
+    "@solidjs/web": "^2.0.4",
+    "solid": "^0.2.1",
+    "solid-js": "^2.0.4"
+  },
+  "devDependencies": {
+    "@solidjs/vite-plugin": "^3.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "eslint-plugin-solid": "^0.20.1",
+    "tailwindcss": "^4.3.5",
+    "vite-plus": "catalog:"
+  }
+}
