@@ -20,3 +20,9 @@
     font-family: InterVariable, sans-serif;
   }
 }
+
+#root {
+  margin: auto;
+  width: 56rem;
+  padding: 4rem;
+}
