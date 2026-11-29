@@ -23,7 +23,15 @@ export default function App() {
 
   return (
     <>
-      <h1>Hey, I'm Alice...</h1>
+      <h1>
+        <a href="https://www.github.com/alicedcodes">
+          <img
+            src="https://www.github.com/alicedcodes.png"
+            class="h-lh inline rounded-full align-bottom"
+          />
+        </a>{" "}
+        Hey, I'm Alice...
+      </h1>
 
       <p class="text-xl">
         An amateur programmer from <b>Brisbane, Australia</b>, where it's <b>{timeAndDay()}</b>.
