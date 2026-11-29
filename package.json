@@ -21,5 +21,12 @@
     "eslint-plugin-solid": "^0.20.1",
     "tailwindcss": "^4.3.5",
     "vite-plus": "catalog:"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.23.0",
+      "onFail": "download"
+    }
   }
 }
