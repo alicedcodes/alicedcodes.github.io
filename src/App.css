@@ -1,18 +1,13 @@
 @import "tailwindcss";
 
-@theme {
-  --color-bg: light-dark(var(--color-mist-100), var(--color-mist-900));
-  --color-text: light-dark(black, white);
-}
-
 :root {
   color-scheme: light dark;
+  background-color: light-dark(var(--color-mist-100), var(--color-mist-900));
+  color: light-dark(black, white);
   font-family: Inter, sans-serif;
   font-feature-settings:
     "liga" 1,
     "calt" 1;
-  background-color: var(--color-bg);
-  color: var(--color-text);
 }
 
 @supports (font-variation-settings: normal) {
