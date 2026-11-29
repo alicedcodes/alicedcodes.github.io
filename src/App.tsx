@@ -23,11 +23,15 @@ export default function App() {
 
   return (
     <>
-      <h1>Hey, I'm Alice!</h1>
+      <h1>Hey, I'm Alice...</h1>
+
+      <p class="text-xl">
+        An amateur programmer from <b>Brisbane, Australia</b>, where it's <b>{timeAndDay()}</b>.
+      </p>
 
       <p>
-        I'm an amateur programmer from <b>Brisbane, Australia</b>, where it is <b>{timeAndDay()}</b>
-        .
+        I write websites in <b>TypeScript</b>, alongside <b>SolidJS and TailwindCSS</b> for more
+        complex websites.
       </p>
     </>
   );
