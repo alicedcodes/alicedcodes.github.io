@@ -52,7 +52,7 @@ export default function App() {
 
       <img
         src="https://alicedcodes.github.io/infinite-minesweeper/preview.png"
-        class="float-right mb-2 ml-2 aspect-4/3 w-40 rounded-sm border object-cover"
+        class="project-image md:float-right md:mb-2 md:ml-2"
       />
 
       <p>An infinite game of Minesweeper I made it because I was unhappy with the other options.</p>

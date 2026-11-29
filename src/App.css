@@ -8,6 +8,10 @@
   font-feature-settings:
     "liga" 1,
     "calt" 1;
+
+  @media (width < 48rem) {
+    font-size: 0.9rem;
+  }
 }
 
 @supports (font-variation-settings: normal) {
@@ -18,9 +22,13 @@
 
 #root {
   margin: auto;
-  width: 56rem;
+  max-width: 56rem;
   padding: 4rem;
   line-height: normal;
+
+  @media (width < 48rem) {
+    padding: 2rem;
+  }
 }
 
 h1 {
@@ -65,4 +73,18 @@ p {
 a {
   color: light-dark(var(--color-blue-900), var(--color-blue-300));
   text-decoration: underline;
+}
+
+.project-image {
+  width: 10rem;
+  aspect-ratio: 4/3;
+  border-radius: 0.5rem;
+  border-width: 1px;
+  object-fit: cover;
+
+  @media (width < 48rem) {
+    width: 20rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
 }
