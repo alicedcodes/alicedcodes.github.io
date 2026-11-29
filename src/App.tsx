@@ -55,11 +55,10 @@ export default function App() {
         class="project-image md:float-right md:mb-2 md:ml-2"
       />
 
-      <p>An infinite game of Minesweeper I made it because I was unhappy with the other options.</p>
-
       <p>
-        It features a WebGL2 renderer to reduce draw speed and memory usage, and is playable offline
-        if installed as a PWA.
+        An infinite game of Minesweeper I made because I was unhappy with the other options. It's
+        playable offline as a PWA and designed to be fast with a small memory footprint (usually
+        around 1.4 MiB), while having a modern look and feel.
       </p>
     </>
   );
