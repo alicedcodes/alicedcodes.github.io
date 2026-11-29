@@ -2,7 +2,7 @@
 
 :root {
   color-scheme: light dark;
-  background-color: light-dark(var(--color-mist-100), var(--color-mist-900));
+  background-color: light-dark(var(--color-gray-100), var(--color-gray-900));
   color: light-dark(black, white);
   font-family: Inter, sans-serif;
   font-feature-settings:
@@ -60,4 +60,9 @@ h6 {
 
 p {
   margin: 1em 0;
+}
+
+a {
+  color: light-dark(var(--color-blue-900), var(--color-blue-300));
+  text-decoration: underline;
 }
