@@ -27,7 +27,7 @@ export default function App() {
         <a href="https://www.github.com/alicedcodes">
           <img
             src="https://www.github.com/alicedcodes.png"
-            class="h-lh inline rounded-full align-bottom"
+            class="inline h-lh rounded-full align-bottom"
           />
         </a>{" "}
         Hey, I'm Alice...
@@ -52,7 +52,7 @@ export default function App() {
 
       <img
         src="https://alicedcodes.github.io/infinite-minesweeper/preview.png"
-        class="float-right w-40 border rounded-sm ml-2 mb-2 aspect-4/3 object-cover "
+        class="float-right mb-2 ml-2 aspect-4/3 w-40 rounded-sm border object-cover"
       />
 
       <p>An infinite game of Minesweeper I made it because I was unhappy with the other options.</p>

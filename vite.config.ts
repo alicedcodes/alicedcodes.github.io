@@ -10,6 +10,7 @@ export default defineConfig({
   fmt: {
     sortImports: { newlinesBetween: false },
     sortPackageJson: { sortScripts: true },
+    sortTailwindcss: { stylesheet: "src/App.css" },
   },
   lint: {
     jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }, "eslint-plugin-solid"],
