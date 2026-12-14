@@ -78,4 +78,17 @@
       transform: rotate(90deg);
     }
   }
+
+  .project-image {
+    width: 10rem;
+    aspect-ratio: 4 / 3;
+    border-width: 1px;
+    border-radius: var(--radius-sm);
+    object-fit: cover;
+
+    @variant max-md {
+      width: 20rem;
+      margin-inline: auto;
+    }
+  }
 }

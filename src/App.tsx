@@ -53,6 +53,21 @@ export default function App() {
             I write websites in <b>TypeScript</b>, alongside <b>SolidJS and TailwindCSS</b> for more
             complex projects.
           </p>
+
+          <h3>
+            <a href="https://alicedcodes.github.io/infinite-minesweeper">Infinite Minesweeper</a>
+          </h3>
+
+          <img
+            src="https://alicedcodes.github.io/infinite-minesweeper/preview.png"
+            class="project-image md:float-right md:mb-2 md:ml-2"
+          />
+
+          <p>
+            An infinite game of Minesweeper I made because I was unhappy with the other options.
+            It's playable offline as a PWA, and designed to be fast with a small memory footprint
+            while having a modern look and feel.
+          </p>
         </details>
       </main>
     </>
