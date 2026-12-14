@@ -31,7 +31,23 @@ export default function App() {
   return (
     <>
       <main class="mx-auto max-w-4xl p-8 md:p-16">
-        <p>{timeAndDay()}</p>
+        <h1>
+          Hey, I'm <b>Alice Driscoll</b>…
+        </h1>
+        <p>
+          An amateur programmer from <b>Brisbane, Australia</b>, where is it <b>{timeAndDay()}</b>.
+        </p>
+
+        <details open>
+          <summary>
+            <h2>Code</h2>
+          </summary>
+
+          <p>
+            I write websites in <b>TypeScript</b>, alongside <b>SolidJS and TailwindCSS</b> for more
+            complex projects.
+          </p>
+        </details>
       </main>
     </>
   );
