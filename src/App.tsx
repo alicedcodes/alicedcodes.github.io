@@ -61,7 +61,7 @@ export default function App() {
 
         <details open>
           <summary>
-            <h2 id="code">Code</h2>
+            <h2 id="professional">Professional</h2>
           </summary>
 
           <p>
@@ -82,6 +82,21 @@ export default function App() {
             An infinite game of Minesweeper I made because I was unhappy with the other options.
             It's playable offline as a PWA, and designed to be fast with a small memory footprint
             while having a modern look and feel.
+          </p>
+        </details>
+
+        <details>
+          <summary>
+            <h2 id="personal">Personal</h2>
+          </summary>
+
+          <h3>Played Games</h3>
+
+          <p>
+            My absolute favourite game of all time is <b>Hollow Knight: Silksong</b>, an incredible
+            game with hundreds of hours of playtime and free DLC, for only $30! I'm also a big fan
+            of the Pokémon games and <b>Dooz's ROM Hacks</b>, as well as Rhythm Paradise, Slay the
+            Spire, and BTD6.
           </p>
         </details>
       </main>
