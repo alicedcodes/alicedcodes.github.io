@@ -5,6 +5,7 @@
 
   --color-primary: light-dark(var(--color-black), var(--color-white));
   --color-accent: light-dark(var(--color-orange-800), var(--color-orange-300));
+  --color-against: light-dark(var(--color-teal-800), var(--color-teal-300));
 }
 
 @layer base {
@@ -33,6 +34,11 @@
   p {
     line-height: var(--leading-relaxed);
     margin: --spacing(4) 0;
+  }
+
+  a {
+    text-decoration: underline;
+    color: var(--color-against);
   }
 
   b {
