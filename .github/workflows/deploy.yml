@@ -41,10 +41,25 @@ jobs:
       - name: Build project
         run: pnpm run build
 
+      - name: Check output includes dotfiles
+        run: ls -la dist/client dist/client/.well-known
+
+      - name: Package artifact
+        run: |
+          tar \
+            --dereference --hard-dereference \
+            --directory ./dist/client \
+            -cvf "$RUNNER_TEMP/artifact.tar" \
+            --exclude=.git --exclude=.github \
+            .
+
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-artifact@v4
         with:
-          path: "./dist/client"
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
 
       - name: Deploy to GitHub Pages
         id: deployment
