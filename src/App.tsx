@@ -32,7 +32,13 @@ export default function App() {
     <>
       <main class="mx-auto max-w-4xl p-8 md:p-16">
         <h1>
-          Hey, I'm <b>Alice Driscoll</b>…
+          <a href="https://www.github.com/alicedcodes">
+            <img
+              src="https://www.github.com/alicedcodes.png"
+              class="inline h-lh rounded-sm border border-primary align-bottom"
+            />
+          </a>{" "}
+          Hey, I'm <b>Alice</b>…
         </h1>
         <p>
           An amateur programmer from <b>Brisbane, Australia</b>, where is it <b>{timeAndDay()}</b>.
