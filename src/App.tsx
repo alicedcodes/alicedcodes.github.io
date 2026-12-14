@@ -1,4 +1,4 @@
-import { createMemo } from "solid-js";
+import { createMemo, onSettled } from "solid-js";
 
 import "./App.css";
 import { createClock } from "./primitives/create-clock";
@@ -28,6 +28,20 @@ export default function App() {
     return `${timeFormat.format(n)} on ${weekDayFormat.format(n)} the ${ordinal(day)}`;
   });
 
+  onSettled(() => {
+    const openFromHash = () => {
+      const id = decodeURIComponent(location.hash.slice(1));
+      if (!id) return;
+
+      const details = document.getElementById(id)?.closest("details");
+      if (details) details.open = true;
+    };
+
+    openFromHash();
+    window.addEventListener("hashchange", openFromHash);
+    return () => window.removeEventListener("hashchange", openFromHash);
+  });
+
   return (
     <>
       <main class="mx-auto max-w-4xl p-8 md:p-16">
@@ -47,7 +61,7 @@ export default function App() {
 
         <details open>
           <summary>
-            <h2>Code</h2>
+            <h2 id="code">Code</h2>
           </summary>
 
           <p>
