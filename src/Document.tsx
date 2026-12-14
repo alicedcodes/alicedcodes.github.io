@@ -9,9 +9,7 @@ export default function Document(props: ParentProps) {
 
         <title>alicedcodes</title>
       </head>
-      <body class="bg-background pb-[env(safe-area-inset-bottom)] text-primary">
-        {props.children}
-      </body>
+      <body>{props.children}</body>
     </html>
   );
 }
