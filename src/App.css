@@ -16,4 +16,21 @@
     color: var(--color-primary);
     padding-bottom: env(safe-area-inset-bottom, 0);
   }
+
+  h1 {
+    font-size: var(--text-3xl);
+    font-weight: var(--font-weight-bold);
+    margin: --spacing(2) 0;
+  }
+
+  h2 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-semibold);
+    margin: --spacing(3) 0;
+  }
+
+  p {
+    line-height: var(--leading-relaxed);
+    margin: --spacing(4) 0;
+  }
 }
