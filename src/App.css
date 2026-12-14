@@ -1,1 +1,11 @@
 @import "tailwindcss";
+
+@theme {
+  --color-background: light-dark(var(--color-stone-100), var(--color-stone-900));
+
+  --color-primary: light-dark(var(--color-black), var(--color-white));
+}
+
+:root {
+  color-scheme: light dark;
+}
