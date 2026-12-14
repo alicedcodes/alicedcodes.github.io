@@ -38,4 +38,32 @@
   b {
     color: var(--color-accent);
   }
+
+  details {
+    summary {
+      cursor: pointer;
+      list-style: none;
+
+      &::-webkit-details-marker {
+        display: none;
+      }
+
+      &::before {
+        content: "\25B8";
+        display: inline-block;
+        position: relative;
+        top: -0.1875rem;
+        margin-right: 0.5rem;
+        scale: 1.5;
+      }
+
+      > * {
+        display: inline;
+      }
+    }
+
+    &[open] > summary::before {
+      transform: rotate(90deg);
+    }
+  }
 }
