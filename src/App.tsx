@@ -30,7 +30,7 @@ export default function App() {
 
   return (
     <>
-      <main class="mx-auto w-240 p-8">
+      <main class="mx-auto max-w-4xl p-8 md:p-16">
         <p>{timeAndDay()}</p>
       </main>
     </>
