@@ -4,7 +4,7 @@
   --color-background: light-dark(var(--color-stone-100), var(--color-stone-900));
 
   --color-primary: light-dark(var(--color-black), var(--color-white));
-  --color-accent: light-dark(var(--color-orange-700), var(--color-orange-400));
+  --color-accent: light-dark(var(--color-orange-800), var(--color-orange-300));
 }
 
 @layer base {
