@@ -1,5 +1,36 @@
+import { createMemo } from "solid-js";
+
 import "./App.css";
+import { createClock } from "./primitives/create-clock";
+
+const LOCALE = "en-AU";
+const TIME_ZONE = "Australia/Brisbane";
+
+const timeFormat = new Intl.DateTimeFormat(LOCALE, { timeZone: TIME_ZONE, timeStyle: "short" });
+const weekDayFormat = new Intl.DateTimeFormat(LOCALE, { timeZone: TIME_ZONE, weekday: "long" });
+const dayFormat = new Intl.DateTimeFormat(LOCALE, { timeZone: TIME_ZONE, day: "numeric" });
+
+const ordinalRules = new Intl.PluralRules(LOCALE, { type: "ordinal" });
+const ordinalSuffixes: Partial<Record<Intl.LDMLPluralRule, string>> = {
+  one: "st",
+  two: "nd",
+  few: "rd",
+};
+
+const ordinal = (n: number) => `${n}${ordinalSuffixes[ordinalRules.select(n)] ?? "th"}`;
 
 export default function App() {
-  return <></>;
+  const now = createClock();
+
+  const timeAndDay = createMemo(() => {
+    const n = now();
+    const day = Number(dayFormat.format(n));
+    return `${timeFormat.format(n)} on ${weekDayFormat.format(n)} the ${ordinal(day)}`;
+  });
+
+  return (
+    <>
+      <p>{timeAndDay()}</p>
+    </>
+  );
 }
