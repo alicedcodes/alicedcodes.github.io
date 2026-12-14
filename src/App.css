@@ -31,6 +31,12 @@
     margin: --spacing(3) 0;
   }
 
+  h3 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-semibold);
+    margin: --spacing(2) 0;
+  }
+
   p {
     line-height: var(--leading-relaxed);
     margin: --spacing(4) 0;
