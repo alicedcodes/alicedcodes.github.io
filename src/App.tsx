@@ -40,6 +40,7 @@ export default function App() {
           </a>{" "}
           Hey, I'm <b>Alice</b>…
         </h1>
+
         <p>
           An amateur programmer from <b>Brisbane, Australia</b>, where is it <b>{timeAndDay()}</b>.
         </p>
@@ -51,7 +52,7 @@ export default function App() {
 
           <p>
             I write websites in <b>TypeScript</b>, alongside <b>SolidJS and TailwindCSS</b> for more
-            complex projects.
+            complex projects. I also know some <b>Rust</b>.
           </p>
 
           <h3>
