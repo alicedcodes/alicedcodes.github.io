@@ -4,6 +4,7 @@
   --color-background: light-dark(var(--color-stone-100), var(--color-stone-900));
 
   --color-primary: light-dark(var(--color-black), var(--color-white));
+  --color-accent: light-dark(var(--color-orange-700), var(--color-orange-400));
 }
 
 @layer base {
@@ -32,5 +33,9 @@
   p {
     line-height: var(--leading-relaxed);
     margin: --spacing(4) 0;
+  }
+
+  b {
+    color: var(--color-accent);
   }
 }
