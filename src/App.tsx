@@ -60,7 +60,7 @@ export default function App() {
 
           <img
             src="https://alicedcodes.github.io/infinite-minesweeper/preview.png"
-            class="project-image md:float-right md:mb-2 md:ml-2"
+            class="project-image md:float-right"
           />
 
           <p>
