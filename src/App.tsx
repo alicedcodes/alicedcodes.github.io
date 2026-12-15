@@ -46,12 +46,10 @@ export default function App() {
     <>
       <main class="mx-auto max-w-4xl p-8 md:p-16">
         <h1>
-          <a href="https://www.github.com/alicedcodes">
-            <img
-              src="https://www.github.com/alicedcodes.png"
-              class="inline h-lh rounded-sm border border-primary align-bottom"
-            />
-          </a>{" "}
+          <img
+            src="https://www.github.com/alicedcodes.png"
+            class="inline aspect-square h-lh rounded-sm border border-primary align-bottom"
+          />{" "}
           Hey, I'm <b>Alice</b>…
         </h1>
 
@@ -66,7 +64,8 @@ export default function App() {
 
           <p>
             I write websites in <b>TypeScript</b>, alongside <b>SolidJS and TailwindCSS</b> for more
-            complex projects. I also know some <b>Rust</b>.
+            complex projects. I also know some <b>Rust</b>. My open-source code is available on{" "}
+            <a href="https://www.github.com/alicedcodes">my GitHub account</a>.
           </p>
 
           <h3>
